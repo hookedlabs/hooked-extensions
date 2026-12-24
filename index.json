@@ -2,6 +2,20 @@
   "version": 1,
   "extensions": [
     {
+      "id": "grafana",
+      "label": "Grafana views",
+      "description": "Prometheus and Loki queries drawn live in a floating window: the show_query tool for sessions, and View on a Grafana query or a promql/logql block of a session.",
+      "icon": "stats",
+      "repo": "https://github.com/hookedlabs/hooked-ext-grafana",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-grafana#readme",
+      "tags": [
+        "grafana",
+        "observability"
+      ]
+    },
+    {
       "id": "incident-io",
       "label": "incident.io",
       "description": "Incidents from the incident.io desktop app: lists, detail, merge, roles, pin, and a session that investigates one. A count of your open incidents and a notification for each new one.",
