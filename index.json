@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "extensions": [
+    {
+      "id": "incident-io",
+      "label": "incident.io",
+      "description": "Incidents from the incident.io desktop app: lists, detail, merge, roles, pin, and a session that investigates one. A count of your open incidents and a notification for each new one.",
+      "icon": "warning",
+      "repo": "https://github.com/hookedlabs/hooked-ext-incident-io",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-incident-io#readme",
+      "tags": ["incidents", "ops"]
+    }
+  ]
+}
