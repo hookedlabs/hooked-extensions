@@ -10,7 +10,38 @@
       "publisher": "hookedlabs",
       "verified": true,
       "homepage": "https://github.com/hookedlabs/hooked-ext-incident-io#readme",
-      "tags": ["incidents", "ops"]
+      "tags": [
+        "incidents",
+        "ops"
+      ]
+    },
+    {
+      "id": "pr-gate",
+      "label": "PR approval gate",
+      "description": "Sessions ask for your approval, in a card and in the desktop app's PR window, before they open a pull request: you check the repo, the branch and the changes, edit the title and the description, then open, draft or deny.",
+      "icon": "github",
+      "repo": "https://github.com/hookedlabs/hooked-ext-pr-gate",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-pr-gate#readme",
+      "tags": [
+        "github",
+        "review"
+      ]
+    },
+    {
+      "id": "universal-artifacts",
+      "label": "Universal Artifacts",
+      "description": "A session lens for the artifacts a session makes on a universal artifacts server (hooked.artifacts): previews, in-place editing of the words, block moves and history.",
+      "icon": "image",
+      "repo": "https://github.com/hookedlabs/hooked-ext-universal-artifacts",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-universal-artifacts#readme",
+      "tags": [
+        "artifacts",
+        "docs"
+      ]
     }
   ]
 }
