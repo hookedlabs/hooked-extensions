@@ -2,6 +2,20 @@
   "version": 1,
   "extensions": [
     {
+      "id": "artifacts",
+      "label": "Artifacts",
+      "description": "An Artifacts tab in the sessions of the desktop app: the claude.ai artifacts, slides and designs a session produces, opened in place, and a selected zone sent back to Claude as a comment.",
+      "icon": "image",
+      "repo": "https://github.com/hookedlabs/hooked-ext-artifacts",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-artifacts#readme",
+      "tags": [
+        "artifacts",
+        "claude"
+      ]
+    },
+    {
       "id": "grafana",
       "label": "Grafana views",
       "description": "Prometheus and Loki queries drawn live in a floating window: the show_query tool for sessions, and View on a Grafana query or a promql/logql block of a session.",
