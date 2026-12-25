@@ -16,6 +16,20 @@
       ]
     },
     {
+      "id": "browser",
+      "label": "Browser",
+      "description": "A browser per session in the macOS desktop app, which you use and the session's agent drives with browser_* tools: open a page, read it, click, type, take a picture.",
+      "icon": "globe",
+      "repo": "https://github.com/hookedlabs/hooked-ext-browser",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-browser#readme",
+      "tags": [
+        "browser",
+        "automation"
+      ]
+    },
+    {
       "id": "grafana",
       "label": "Grafana views",
       "description": "Prometheus and Loki queries drawn live in a floating window: the show_query tool for sessions, and View on a Grafana query or a promql/logql block of a session.",
