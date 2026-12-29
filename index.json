@@ -157,6 +157,21 @@
       ]
     },
     {
+      "id": "pdf",
+      "label": "PDF",
+      "description": "A PDF tab in sessions: the PDFs a session read, wrote or showed, rendered in place, with comments on a passage or a zone sent to the agent, who answers in the margin.",
+      "icon": "file-text",
+      "repo": "https://github.com/hookedlabs/hooked-ext-pdf",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-pdf#readme",
+      "tags": [
+        "pdf",
+        "review",
+        "comments"
+      ]
+    },
+    {
       "id": "pr-gate",
       "label": "PR approval gate",
       "description": "Sessions ask for your approval, in a card and in the desktop app's PR window, before they open a pull request: you check the repo, the branch and the changes, edit the title and the description, then open, draft or deny.",
