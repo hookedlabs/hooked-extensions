@@ -58,6 +58,48 @@
       ]
     },
     {
+      "id": "digest",
+      "label": "Digest",
+      "description": "A daily AI recap of the previous day's sessions: what shipped, what is pending, what is blocked. A Digest page, a daily scheduler and the get_digest tool for sessions.",
+      "icon": "digest",
+      "repo": "https://github.com/hookedlabs/hooked-ext-digest",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-digest#readme",
+      "tags": [
+        "recap",
+        "daily"
+      ]
+    },
+    {
+      "id": "flows",
+      "label": "Flows",
+      "description": "Pipelines of driven sessions (pilot, build, review, test, decide), walked like a CI pipeline, with tools for sessions to start and report on flows.",
+      "icon": "workflow",
+      "repo": "https://github.com/hookedlabs/hooked-ext-flows",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-flows#readme",
+      "tags": [
+        "pipelines",
+        "agents"
+      ]
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "description": "The GitHub page (reviews, your PRs, notifications), PR watches that wake a session on checks, conflicts or comments, and PR review tags on sessions.",
+      "icon": "pr",
+      "repo": "https://github.com/hookedlabs/hooked-ext-github",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-github#readme",
+      "tags": [
+        "github",
+        "review"
+      ]
+    },
+    {
       "id": "grafana",
       "label": "Grafana views",
       "description": "Prometheus and Loki queries drawn live in a floating window: the show_query tool for sessions, and View on a Grafana query or a promql/logql block of a session.",
@@ -72,6 +114,21 @@
       ]
     },
     {
+      "id": "hub",
+      "label": "Machines",
+      "description": "A hub for other hooked instances: their sessions in the list, their state on the Machines page, enrolment with one-time codes, and Eclipse Che workspaces as machines.",
+      "icon": "monitor",
+      "repo": "https://github.com/hookedlabs/hooked-ext-hub",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-hub#readme",
+      "tags": [
+        "machines",
+        "remote",
+        "kubernetes"
+      ]
+    },
+    {
       "id": "incident-io",
       "label": "incident.io",
       "description": "Incidents from the incident.io desktop app: lists, detail, merge, roles, pin, and a session that investigates one. A count of your open incidents and a notification for each new one.",
@@ -83,6 +140,20 @@
       "tags": [
         "incidents",
         "ops"
+      ]
+    },
+    {
+      "id": "node",
+      "label": "Node",
+      "description": "Lets a hooked hub (the Machines extension) reach this machine: its identity at /api/node/info, and the tunnel to the hub that `mise run hub-join` sets up.",
+      "icon": "monitor",
+      "repo": "https://github.com/hookedlabs/hooked-ext-node",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-node#readme",
+      "tags": [
+        "machines",
+        "remote"
       ]
     },
     {
@@ -112,6 +183,34 @@
       "tags": [
         "github",
         "review"
+      ]
+    },
+    {
+      "id": "remote-control",
+      "label": "Remote control",
+      "description": "Keeps a claude remote-control server running per project, so each shows up as an environment in the Claude app.",
+      "icon": "plug",
+      "repo": "https://github.com/hookedlabs/hooked-ext-remote-control",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-remote-control#readme",
+      "tags": [
+        "claude",
+        "remote"
+      ]
+    },
+    {
+      "id": "show-work",
+      "label": "Show your work",
+      "description": "Gives sessions show_image, show_video and show_audio: the screenshots, recordings and audio an agent makes, shown in the conversation with what changed.",
+      "icon": "image",
+      "repo": "https://github.com/hookedlabs/hooked-ext-show-work",
+      "publisher": "hookedlabs",
+      "verified": true,
+      "homepage": "https://github.com/hookedlabs/hooked-ext-show-work#readme",
+      "tags": [
+        "media",
+        "screenshots"
       ]
     },
     {
